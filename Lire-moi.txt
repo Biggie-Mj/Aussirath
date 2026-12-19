@@ -1,0 +1,44 @@
+AUSSIRATH • LE GRIMOIRE DU MJ • V3
+19 décembre 2026
+
+MISE À JOUR
+Dans la version précédente, exporte d’abord chaque partie à conserver. Mets à jour le contenu du même dossier GitHub Pages et garde le répertoire i. Conserve la même URL, le même navigateur et la même icône sur l’iPad. Rouvre en ligne. Si l’ancienne interface réapparaît, ferme toutes les fenêtres du Grimoire et rouvre-le après la mise à jour. Le dragon, le titre de la partie dans le bandeau et la mention V3 dans les réglages identifient la nouvelle version. L’icône existante peut garder une ancienne illustration. Exporte avant toute réinstallation. N’efface pas les données du site.
+
+La première ouverture convertit les sessions et copies de l’ancienne base locale en une seule transaction. Une copie déplacée, un changement d’app, d’adresse ou d’appareil peut avoir un stockage distinct. Importe alors tes JSON. L’app ne synchronise rien avec GitHub.
+Le site publié contient toutes les ressources de préparation et les secrets du MJ. Ne place jamais de fichier de sauvegarde personnel dans le dépôt.
+
+MES SESSIONS
+• Touche le titre de la partie dans le bandeau, près de la loupe. Choisis une autre session pour la reprendre. Le chronomètre de la précédente se met en pause.
+• Les changements se sauvegardent automatiquement. Sauvegarder crée un point daté sur cet appareil. Quand l’état a changé, une copie automatique est tentée toutes les cinq minutes, lors du passage en arrière-plan et au changement de session. Cinq points manuels et cinq points automatiques par session sont conservés. Une restauration ouvre une copie indépendante.
+• Le menu … permet de renommer, dupliquer, exporter ou retirer une session inactive. Une nouvelle session reprend la préparation du 19/12 au Bastion.
+• Exporter prépare un JSON du Grimoire avec tes fiches, états, notes et médias personnels. Enregistre-le dans Fichiers ou partage-le. Il est confidentiel. Les images d’origine restent dans l’application. Importer ouvre un JSON Grimoire V2 ou V3 sans remplacer la partie en cours. Les sauvegardes de l’application Cockpit utilisent un autre format.
+• Utilise une seule fenêtre pour modifier tes parties. En cas de conflit, exporte la partie en cours avant de recharger.
+• Les permissions et l’espace disponible dépendent de l’appareil. Ouvre Réglages > Stockage local pour demander la protection, examiner le quota estimé et vérifier le cache. Une protection accordée ne remplace jamais l’export dans Fichiers.
+
+GALERIE
+• Importer permet de sélectionner plusieurs images, d’attribuer un nom et une catégorie à chacune et de conserver leur résolution ou d’alléger les grandes photos. Le mode original est conseillé pour les cartes et animations. Pour une compatibilité maximale sur iPad, privilégie JPEG, WebP et PNG.
+• Appuie sur une image pour la montrer en grand. Les cercles permettent de sélectionner plusieurs illustrations. Partager prépare les fichiers, puis ouvre la feuille de partage sur les appareils compatibles. Le téléchargement direct d’une image ou d’un ZIP reste disponible. Les noms de fichiers et les métadonnées intégrées aux originaux peuvent être visibles des destinataires. Vérifie-les avant partage.
+• Les catégories personnalisées sont propres à la session. Le menu … change le nom, l’ordre, la catégorie et le lien d’une image ajoutée. Autre session permet de réutiliser un média sans le dupliquer.
+• Les sauvegardes locales conservent des références. Le nettoyage ne vise que les images dont aucune session, copie ou opération annulable n’a encore besoin.
+
+Sur iPad
+Ouvre l’archive dans un lecteur de sites locaux compatible JavaScript et stockage web, ou décompresse-la et importe son dossier complet. La page de départ est index.html. Garde le même lecteur, le même dossier et la même copie pour retrouver tes données.
+L’aperçu rapide d’un fichier n’est pas un navigateur complet. Si tu restes sur « Ouverture du grimoire », utilise un lecteur web local.
+La version autonome Aussirath-V3.html rassemble les ressources de jeu en un fichier et s’utilise indépendamment de ce dossier.
+
+Installation web facultative
+Place tous les fichiers ensemble à la racine d’un site statique HTTPS de confiance, en conservant le dossier i. Garde ton hébergement privé si tu souhaites réserver les secrets aux MJ. Les fichiers contiennent toute la préparation. Les actions de jeu et les images ajoutées restent locales.
+Ouvre l’URL avec Safari, touche Partager, puis Sur l’écran d’accueil et Ouvrir comme app web. Lance ensuite la nouvelle icône avec le réseau disponible et attends la mise en cache. Vérifie le statut dans les réglages. Si tu modifies les ressources de l’application, change aussi le suffixe de version de cache dans sw.js.
+Pour tester sur un ordinateur avec Python 3, place-toi dans le dossier décompressé, exécute python3 -m http.server 8080 --bind 127.0.0.1 et ouvre http://127.0.0.1:8080/ dans le navigateur de cet ordinateur.
+
+Avant la table
+1. Ouvre les réglages, vérifie le stockage et ajoute une note de test. Ferme l’app, active le mode avion puis rouvre-la. Retrouve la note, ouvre un portrait et un plan. Si le stockage du lecteur est temporaire, utilise l’export puis l’import après chaque ouverture.
+2. Exporte la partie dans Fichiers. Une copie JSON contient ta session et tes médias personnels. Les illustrations de base restent dans l’application. Si le téléchargement est bloqué, utilise Mes sessions > Copier ou coller et conserve le contenu dans une note. L’import crée une nouvelle session. Un changement de lecteur, une purge de données ou une réinstallation peut faire disparaître les sauvegardes locales.
+3. Acte I > Début fort permet de passer du conseil au sauvetage d’Edern. La trame et les quêtes progressent indépendamment. Épingle une fiche depuis sa punaise. La loupe retrouve notamment Gordon sous Marek.
+4. Atlas > numéro ouvre un repère. Révèle un nom, ajuste la position ou consulte le lieu sans déplacer le groupe. Les annotations restent côté MJ. Vue joueurs affiche la carte vierge et les seuls noms révélés. Reprends l’iPad avant de confirmer Retour MJ. La vue joueurs sert à montrer la carte sous ta surveillance. Elle ne verrouille pas l’app.
+5. Les repères absents de la carte légendée sont approximatifs. Le placement des cinq environnements est une suggestion. Les associations entre fiches et les évolutions du monde restent à la discrétion du MJ.
+6. Sur une fiche, la plume ajoute une note liée. Le bouton Indice permet d’enregistrer un indice communiqué. Le MJ confirme la découverte complète d’une vérité. Le journal s’exporte en Markdown.
+7. Le bouton d’annulation couvre les 25 derniers changements de partie dans la session ouverte. Crée une copie locale avant un choix majeur. 
+
+Sources
+Dossiers fournis pour la session, lieux-situations, annexes et noms, 24 visages, vérités, quêtes, 225 micro-scènes, cartes et plans tactiques d’Aussirath. Police Inter et Lora sous OFL. Icônes Lucide sous licence ISC. Licences dans cette archive.
