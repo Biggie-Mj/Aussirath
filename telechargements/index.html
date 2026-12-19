@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Téléchargements · Aussirath V3</title>
+<link rel="icon" href="../dragon-192.png">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#091621;color:#ecf3f9;font:17px/1.5 system-ui,sans-serif}
+main{width:min(94%,760px);margin:auto;padding:6vh 12px 30px}
+header,section{display:flex;align-items:center;gap:20px}header{margin-bottom:28px}
+h1,h2,p{margin:0}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(25px,5vw,36px)}h2{font-size:22px}
+header p,small{color:#f4cd8a;font-size:13px;font-weight:bold;letter-spacing:1.6px}
+img{border-radius:20px;width:86px}section{border-top:1px solid #344757;padding:22px 0;justify-content:space-between}
+section p,footer{font-size:16px;color:#bed1de;margin-top:6px}a{color:#97d8f6}button,.action{font:bold 16px system-ui;cursor:pointer;background:#f3cc89;color:#172131;min-width:145px;text-align:center;padding:14px 18px;border-radius:10px;border:none;text-decoration:none}
+button:disabled{opacity:.6}footer{border-top:1px solid #344757;padding:22px 0}#status{color:#a7e8e4;margin:12px 0}
+@media(max-width:600px){section{flex-direction:column;align-items:stretch;gap:12px}img{width:64px}}
+</style></head>
+<body><main>
+<header><img src="../dragon-192.png" alt=""><div><p>AUSSIRATH · V3</p><h1>Téléchargements du MJ</h1></div></header>
+<section><div><h2>Application iPad</h2><p>Archive ZIP · 18,5 Mo<br>Site complet avec le guide d’installation et les ressources hors ligne.</p></div><button data-kind="zip">Préparer le ZIP</button></section>
+<section><div><h2>Version autonome</h2><p>Fichier HTML · 24,8 Mo<br>Pour un lecteur local compatible avec JavaScript.</p></div><button data-kind="html">Préparer le HTML</button></section>
+<section><div><h2>Dragon de givre</h2><p>Logo haute définition · PNG · 2,1 Mo</p></div><a class="action" download href="Logo-Aussirath.png">Enregistrer</a></section>
+<p role="status" id="status"></p>
+<footer>La préparation nécessite une connexion et vérifie chaque fichier avant le téléchargement. Les deux versions contiennent les secrets du MJ. Les parties personnelles restent sur ton appareil.<br><br><a href="../">Ouvrir le Grimoire</a></footer>
+</main><script src="assemble.js"></script>
+<script>
+const statusLine = document.getElementById('status');
+async function read(path) {
+  const response = await fetch(path,{cache:'no-store'});
+  if (!response.ok) throw Error('Ressource indisponible. Vérifie la connexion et réessaie.');
+  return new Uint8Array(await response.arrayBuffer());
+}
+for (const button of document.querySelectorAll('button')) {
+  button.onclick = async () => {
+    const label = button.textContent;
+    document.querySelectorAll('button').forEach(b=>b.disabled=true);
+    statusLine.textContent='Préparation en cours…';
+    try {
+      const {blob,filename} = await assemble(button.dataset.kind,read,(n,total)=>{
+        button.textContent=n+' / '+total;
+      });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = filename;
+      link.className = 'action';
+      link.textContent = 'Enregistrer';
+      button.replaceWith(link);
+      statusLine.textContent=filename+' est vérifié. Touche « Enregistrer ».';
+    } catch (e) {
+      statusLine.textContent=e.message;
+      button.textContent=label;
+    } finally {document.querySelectorAll('button').forEach(b=>b.disabled=false)}
+  };
+}
+</script></body></html>

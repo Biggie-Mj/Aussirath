@@ -19,3 +19,9 @@ Application de table pour iPad en paysage, préparée pour la session du 19 déc
 - Les données de jeu restent sur l’appareil. Exporte chaque partie avant de changer d’appareil ou de réinstaller l’application. Ne publie jamais tes sauvegardes dans le dépôt.
 
 Consulte le [guide complet](Lire-moi.txt) pour les détails sur le stockage local, le partage et le fonctionnement hors connexion.
+
+## Téléchargements
+
+[Préparer le ZIP iPad ou le fichier HTML autonome](https://biggie-mj.github.io/Aussirath/telechargements/) après activation de GitHub Pages. Le [logo haute définition](telechargements/Logo-Aussirath.png) est également disponible.
+
+La page de téléchargement réutilise les ressources du dépôt. Les fichiers `html.bin`, `zip.bin` et `sources.json` contiennent les données complémentaires de la V3 et les empreintes des fichiers originaux. Chaque fichier reconstitué est vérifié avant enregistrement. Si les ressources sont modifiées, il faut actualiser ces données pour la nouvelle version. Ce dossier reste en dehors du cache de jeu.
